@@ -14,4 +14,4 @@ Hacer una extensión de expresiones regulares.
 ## 👥 Roles del equipo  
 - **Project Manager:** San
 - **Scrum Master:** Roberto
-- **Equipo de desarrollo:** Sofia, Adrian, Tlane, Diego Alonso Bugarin Estrada
+- **Equipo de desarrollo:** Sofia, Adrian, Tlanetzi, Diego Alonso Bugarin Estrada
