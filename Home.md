@@ -12,6 +12,6 @@ Hacer una extensión de expresiones regulares.
 - WhatsApp (comunicación del equipo)
 
 ## 👥 Roles del equipo  
-- **Project Manager:** San
-- **Scrum Master:** Roberto
+- **Project Manager:** Santiago Ortiz
+- **Scrum Master:** Roberto Andonie
 - **Equipo de desarrollo:** Sofia Cantú, Adrian Hernandez, Tlanetzi Chavez, Diego Alonso Bugarin
