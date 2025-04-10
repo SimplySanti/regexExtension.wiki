@@ -12,7 +12,6 @@ Hacer una extensión de expresiones regulares.
 - WhatsApp (comunicación del equipo)
 
 ## 👥 Roles del equipo  
-- **Product Owner:**  
-- **Project Manager:**
-- **Scrum Master:** Cambia cada semana  
-- **Equipo de desarrollo:**  
+- **Project Manager:** San
+- **Scrum Master:** Roberto
+- **Equipo de desarrollo:** Sofia, Adrian, Tlane, Diego Alonso Bugarin Estrada
