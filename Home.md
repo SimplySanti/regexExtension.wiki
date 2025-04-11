@@ -14,6 +14,7 @@ regular dentro de la ventana actual con el color seleccionado.
 - Visual Studio Code (VSCode)  
 - GitHub (control de versiones)  
 - WhatsApp (comunicación del equipo)
+- Plasmo Framework
 
 ## 👥 Roles del equipo  
 - **Project Manager:** Santiago Ortiz
