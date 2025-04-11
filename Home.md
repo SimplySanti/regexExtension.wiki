@@ -8,7 +8,7 @@ regular dentro de la ventana actual con el color seleccionado.
 ![image](https://github.com/user-attachments/assets/381ebc51-39f6-46e5-bac7-b8763538ed36)
 
 ## 🧪 Lenguaje  
-- Python
+- Typescript
 
 ## 🛠️ Entorno y herramientas  
 - Visual Studio Code (VSCode)  
