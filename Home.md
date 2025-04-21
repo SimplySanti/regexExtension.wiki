@@ -5,7 +5,7 @@ Extension de google que permite escribir una expresion regular en un recuadro y 
 La expresion regular es procesada para resaltar cualquier texto que haga match con la expresion
 regular dentro de la ventana actual con el color seleccionado. 
 
-![image](https://github.com/user-attachments/assets/381ebc51-39f6-46e5-bac7-b8763538ed36)
+![image](https://github.com/user-attachments/assets/7e8f6600-e8e4-4cf9-aa97-374b6aa7529f)
 
 ## 🧪 Lenguaje  
 - Typescript
