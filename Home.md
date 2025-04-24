@@ -20,3 +20,6 @@ regular dentro de la ventana actual con el color seleccionado.
 - **Project Manager:** Santiago Ortiz
 - **Scrum Master:** Roberto Andonie
 - **Equipo de desarrollo:** Sofia Cantú, Adrian Hernandez, Tlanetzi Chavez, Diego Alonso Bugarin
+
+## Figma
+https://www.figma.com/design/JiHv2QHj7TPkzWQ2op1o3z/r?node-id=0-1&t=XGmBlmxiAehOEowv-1
